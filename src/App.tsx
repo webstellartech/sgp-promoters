@@ -13,7 +13,7 @@ import Testimonials from "./pages/Testimonials";
 export default function App() {
   return (
     <>
-      <ScrollToTop />
+      {/* <ScrollToTop />
       <Navbar />
 
       <main>
@@ -51,7 +51,7 @@ export default function App() {
 
       <Footer />
     </>
-  );
+  ); */}
 }
 
 
