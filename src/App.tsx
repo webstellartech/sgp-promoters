@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+{/*import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
@@ -8,7 +8,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./components/ScrollToTop";
-import Testimonials from "./pages/Testimonials";
+import Testimonials from "./pages/Testimonials";*/}
 
 export default function App() {
   return (
